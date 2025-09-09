@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BankingSuite" parallel="tests" thread-count="2">
+
+  <test name="LoanTests">
+    <classes>
+      <class name="tests.LoanTest"/>
+      <class name="tests.LoginTest"/>
+      <class name="tests.LoanApprovalTest"/>
+    </classes>
+  </test>
+
+  <test name="FundTransferTests">
+    <classes>
+      <class name="tests.FundTransferTest"/>
+      <class name="tests.TransactionTest"/> <!-- ✅ Corrected spelling -->
+    </classes>
+  </test>
+
+</suite>

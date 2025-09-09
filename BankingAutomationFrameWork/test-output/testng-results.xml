@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-09T08:40:24 IST" name="BankingSuite" finished-at="2025-09-09T08:41:17 IST" duration-ms="53411">
+    <groups>
+    </groups>
+    <test started-at="2025-09-09T08:40:24 IST" name="FundTransferTests" finished-at="2025-09-09T08:40:42 IST" duration-ms="18402">
+      <class name="tests.FundTransferTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FundTransferTest@2f465398]" started-at="2025-09-09T08:40:24 IST" name="setup" finished-at="2025-09-09T08:40:31 IST" duration-ms="6792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="fundTransferTest()[pri:0, instance:tests.FundTransferTest@2f465398]" started-at="2025-09-09T08:40:31 IST" name="fundTransferTest" finished-at="2025-09-09T08:40:35 IST" duration-ms="4712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fundTransferTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FundTransferTest@2f465398]" started-at="2025-09-09T08:40:35 IST" name="tearDown" finished-at="2025-09-09T08:40:36 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FundTransferTest -->
+      <class name="tests.TransactionTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TransactionTest@548e6d58]" started-at="2025-09-09T08:40:36 IST" name="setup" finished-at="2025-09-09T08:40:38 IST" duration-ms="2323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateTransactionHistory()[pri:0, instance:tests.TransactionTest@548e6d58]" started-at="2025-09-09T08:40:38 IST" name="validateTransactionHistory" finished-at="2025-09-09T08:40:42 IST" duration-ms="3961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateTransactionHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TransactionTest@548e6d58]" started-at="2025-09-09T08:40:42 IST" name="tearDown" finished-at="2025-09-09T08:40:42 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TransactionTest -->
+    </test> <!-- FundTransferTests -->
+    <test started-at="2025-09-09T08:40:24 IST" name="LoanTests" finished-at="2025-09-09T08:41:17 IST" duration-ms="53411">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:40:52 IST" name="setup" finished-at="2025-09-09T08:40:55 IST" duration-ms="2913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidLogin()[pri:1, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:40:55 IST" name="testValidLogin" finished-at="2025-09-09T08:40:56 IST" duration-ms="808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:40:56 IST" name="tearDown" finished-at="2025-09-09T08:40:56 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:40:56 IST" name="setup" finished-at="2025-09-09T08:40:58 IST" duration-ms="2691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyUsername()[pri:2, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:40:58 IST" name="testEmptyUsername" finished-at="2025-09-09T08:41:09 IST" duration-ms="10609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:09 IST" name="tearDown" finished-at="2025-09-09T08:41:09 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:09 IST" name="setup" finished-at="2025-09-09T08:41:12 IST" duration-ms="2994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyPassword()[pri:3, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:12 IST" name="testEmptyPassword" finished-at="2025-09-09T08:41:13 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:13 IST" name="tearDown" finished-at="2025-09-09T08:41:13 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:13 IST" name="setup" finished-at="2025-09-09T08:41:16 IST" duration-ms="2812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyUsernameAndPassword()[pri:4, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:16 IST" name="testEmptyUsernameAndPassword" finished-at="2025-09-09T08:41:17 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyUsernameAndPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4988d8b8]" started-at="2025-09-09T08:41:17 IST" name="tearDown" finished-at="2025-09-09T08:41:17 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.LoanApprovalTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoanApprovalTest@c0c2f8d]" started-at="2025-09-09T08:40:35 IST" name="setup" finished-at="2025-09-09T08:40:38 IST" duration-ms="2441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loanTestsFromExcel()[pri:0, instance:tests.LoanApprovalTest@c0c2f8d]" started-at="2025-09-09T08:40:38 IST" name="loanTestsFromExcel" finished-at="2025-09-09T08:40:49 IST" duration-ms="11664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanTestsFromExcel -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoanApprovalTest@c0c2f8d]" started-at="2025-09-09T08:40:49 IST" name="tearDown" finished-at="2025-09-09T08:40:52 IST" duration-ms="2350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoanApprovalTest -->
+      <class name="tests.LoanTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoanTest@79079097]" started-at="2025-09-09T08:40:24 IST" name="setup" finished-at="2025-09-09T08:40:30 IST" duration-ms="6567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loanApplicationTest()[pri:0, instance:tests.LoanTest@79079097]" started-at="2025-09-09T08:40:30 IST" name="loanApplicationTest" finished-at="2025-09-09T08:40:34 IST" duration-ms="4133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanApplicationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoanTest@79079097]" started-at="2025-09-09T08:40:34 IST" name="tearDown" finished-at="2025-09-09T08:40:35 IST" duration-ms="902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoanTest -->
+    </test> <!-- LoanTests -->
+  </suite> <!-- BankingSuite -->
+</testng-results>
